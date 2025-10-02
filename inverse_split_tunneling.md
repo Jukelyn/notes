@@ -3,7 +3,7 @@ OOTB, PiVPN doesn't support L2TP + IPSec so uhh [here is an alternative](https:/
 1. Disable “Send all traffic over VPN” in network settings
 1. Open terminal and do ifconfig to see the interfaces
 1. Connect to VPN and see which interface is assigned
-1. Run `netstat -rn`or `route -n` to see routing table and find the default VPN gateway
+1. Run `netstat -rn` or to see routing table and find the default VPN gateway
 1. Use `route` to add specific IPs that should not go through the VPN.
    - There should be a way to do this via DNS and not IP, will have to investigate
 
