@@ -1,4 +1,4 @@
-PiVPN ootb doesn't support L2TP/IPSec so uhh [here is an alternative](https://ritazh.com/setup-your-own-l2tp-vpn-server-with-raspberry-pi-170d3d4df04c).
+OOTB, PiVPN doesn't support L2TP + IPSec so uhh [here is an alternative](https://ritazh.com/setup-your-own-l2tp-vpn-server-with-raspberry-pi-170d3d4df04c). L2TP is needed because the option in step 1 isn't available for a basic wireguard or OpenVPN setup. See [here for more info](https://support.apple.com/en-hk/guide/mac-help/mchlp1579/mac).
 
 1. Disable “Send all traffic over VPN” in network settings
 1. Open terminal and do ifconfig to see the interfaces
